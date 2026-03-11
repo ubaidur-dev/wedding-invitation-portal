@@ -18,4 +18,5 @@ Instead of using a generic website builder, I wanted to show how a simple landin
 * **Bootstrap 5:** Used for its reliable grid system to ensure 100% responsiveness.
 
 ### How to Use
-Simply clone the repository and open the index.html file in any modern browser. The project is ready to go with no complex installation needed.
+* Simply clone the repository and open the index.html file in any modern browser. 
+* The project is ready to go with no complex installation needed.
